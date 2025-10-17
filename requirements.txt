@@ -1,0 +1,6 @@
+ultralytics==8.3.50
+opencv-python
+numpy
+pydantic
+pyttsx3          
+streamlit       
